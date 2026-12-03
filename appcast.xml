@@ -6,6 +6,20 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>Token Monitor 1.5</title>
+      <pubDate>Thu, 03 Dec 2026 09:08:17 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Token Monitor 1.5</h3>
+<ul>
+  <li>A long account list scrolls inside the panel, so every account stays in reach.</li>
+  <li>The same email in two organizations (a personal plan and a company seat) can be added twice, as two accounts.</li>
+  <li>Each account shows its organization, your role there and its plan.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v1.5/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="s0T1GZjmzUYEpBFEn2iGKB+0X5Dq6Sov5S3asU6jf3Qk6/8YATTNvZLYFs6274tL3/lSbKvWcw2pJZjNGKgbDw==" length="2391852" />
+    </item>
+    <item>
       <title>Token Monitor 1.4</title>
       <pubDate>Wed, 14 Oct 2026 15:23:22 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
