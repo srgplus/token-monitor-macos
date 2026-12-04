@@ -6,6 +6,21 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>Token Monitor 1.6</title>
+      <pubDate>Fri, 04 Dec 2026 11:03:51 +0000</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Token Monitor 1.6</h3>
+<ul>
+  <li>The panel has two sections: Subscriptions (your Claude accounts) and API.</li>
+  <li>API organizations (Anthropic, OpenAI) show this month's spend against a budget and today's spend, read through SRG+ Connect.</li>
+  <li>Google Gemini: tokens this month and today, and spend from Google's billing export (a few hours behind; the card says up to when).</li>
+  <li>Settings: a new SRG+ Connect row, and Add account now asks Subscription or API.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v1.6/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="SY/U1QSOQKUn+zdyTft5GTnuXoPxMNb4WM9MqIbFws/yXYPZ3d03VNPYFBgMAQi5imHlydyBJUDKykGThNQLBA==" length="2855116" />
+    </item>
+    <item>
       <title>Token Monitor 1.5</title>
       <pubDate>Thu, 03 Dec 2026 09:08:17 +0000</pubDate>
       <sparkle:version>6</sparkle:version>
