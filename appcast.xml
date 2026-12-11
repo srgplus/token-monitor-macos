@@ -6,6 +6,24 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.0</title>
+      <pubDate>Fri, 11 Dec 2026 05:54:49 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.0</h3>
+<p>Token Monitor is now SRG+ Monitor: the health of all of SRG+ next to your AI limits.</p>
+<ul>
+  <li>A window with a sidebar: Overview, Services, Incidents, Versions and AI Usage. Open it from the panel or the Dock while it is open.</li>
+  <li>Services: every backend service and web app, checked every minute, with 90 days of daily bars and uptime. Outside services (Cloudflare, MongoDB Atlas, Twilio, Stripe, Apple and more) from their status pages.</li>
+  <li>Incidents: what went down, when it came back and how long it lasted.</li>
+  <li>Versions: every app of the family, on every platform, from the versions board.</li>
+  <li>The menu bar icon gets a red dot when one of our services is down or the checker goes silent, and a Mac notification says when it goes down and comes back.</li>
+  <li>Settings: paste the status key once (System health).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.0/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="SCJqXsKFJxyLYDI1vh8WSXaqeK9mz6+Oaz5nZ9dgAwlemqIzitJTuhX7a+I2HfHLdRWnmDpviAhKtnD5wim1Cw==" length="3527412" />
+    </item>
+    <item>
       <title>Token Monitor 1.6</title>
       <pubDate>Fri, 04 Dec 2026 11:03:51 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
