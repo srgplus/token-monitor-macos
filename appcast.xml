@@ -6,6 +6,23 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.1</title>
+      <pubDate>Sat, 12 Dec 2026 08:15:14 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.1</h3>
+<p>A proper Mac app now, with its own icon.</p>
+<ul>
+  <li>Always in the Dock and in Cmd-Tab, like the other SRG+ apps. A click on the Dock icon opens the window; the menu bar icon stays for a quick look.</li>
+  <li>A new icon: a green pulse on a dark screen that ends in the SRG+ plus.</li>
+  <li>Every row shows its app's icon: SRG+, Teams, CRM, Connect, Docs, Forms, Finance, Create, Key and Sites, and the outside services on their own colours. The state is the small dot on the icon.</li>
+  <li>The top line says "Working, 1 warning" when something needs a look, instead of "All systems working" next to an orange sign.</li>
+  <li>The app menu has Check for Updates, and Window › SRG+ Monitor (Cmd-0) opens the window.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.1/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="361AX7XSrtlTX1lUeF+zcMHahgm5LVgltoC3Oah+d1gpA1U2z/5FJYo7Hz0xwRxPxMzTQhEqapczWGYW1TRGAg==" length="3892800" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.0</title>
       <pubDate>Fri, 11 Dec 2026 05:54:49 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
