@@ -6,6 +6,18 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.2</title>
+      <pubDate>Sun, 13 Dec 2026 09:45:28 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.2</h3>
+<ul>
+  <li>Outside services show their real logos: MongoDB Atlas, Cloudflare, Google Cloud, LiveKit, Bunny, Twilio, Resend, Supabase, Stripe, Apple, Claude, OpenAI and GitHub.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.2/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="4XtcwaE5eABEjVy6fSWvvD1YM/027qpsu9hw/A+sbj0RsfPswXnI6OzAiVh910WXn/hE6HEePyV/3gp8ljZtCQ==" length="3954118" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.1</title>
       <pubDate>Sat, 12 Dec 2026 08:15:14 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
