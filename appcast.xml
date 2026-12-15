@@ -6,6 +6,21 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.3</title>
+      <pubDate>Tue, 15 Dec 2026 19:24:56 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.3</h3>
+<ul>
+  <li>Unpaid bills: the Overview shows every provider bill our cards did not pay, with the amount, the reason and a Pay button, and the Mac tells you about a new one.</li>
+  <li>AI Usage shows the API spend of Claude, OpenAI and Gemini without adding them in Settings, and warns when prepaid credit is low or used up.</li>
+  <li>Models: what is left at fal.ai, Replicate, OpenRouter and WaveSpeed, and the account and card that pay them (it was Money in SRG+ Create).</li>
+  <li>A Mac notification at 80% and 100% of an API organization's monthly budget.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.3/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="UTJc6isP9r/rgDiWnaui/o4DxSUpwaF9BfzR3Gj3gIDBsAFI3INsGFNBoOgI1a/lOuJuGBG0GZUjareO7F5nAA==" length="4311816" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.2</title>
       <pubDate>Sun, 13 Dec 2026 09:45:28 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
