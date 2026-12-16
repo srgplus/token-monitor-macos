@@ -6,6 +6,21 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.4</title>
+      <pubDate>Wed, 16 Dec 2026 22:26:34 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.4</h3>
+<ul>
+  <li>AI Usage says what is spent and what is left: each API account shows Credit left, how long it lasts at this pace, Spent this month and Spent today.</li>
+  <li>Gemini shows what it really used, and that Google's credit paid it. Anthropic's "today" is no longer $0.</li>
+  <li>Set the balance once from the provider's billing page (or after a top-up) and it counts down from there. Orange when less than a week is left.</li>
+  <li>Add account is now in the AI Usage window, and a new Anthropic, OpenAI or Gemini account can be added with its key.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.4/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="/0n/5zF9WO1t+oBpPhuP2VNTh4kwIf8emAiyxPGYgiZKZ0DGIiAoJzJZwgnJJdo7FD8HN5Y4iAuCuvfvfkZxCg==" length="4374519" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.3</title>
       <pubDate>Tue, 15 Dec 2026 19:24:56 +0000</pubDate>
       <sparkle:version>11</sparkle:version>
