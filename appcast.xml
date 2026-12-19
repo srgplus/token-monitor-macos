@@ -6,6 +6,21 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.5</title>
+      <pubDate>Sat, 19 Dec 2026 04:53:43 +0000</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.5</h3>
+<ul>
+  <li>Refresh reads everything again now, the unpaid bills too, and its arrow turns while it reads.</li>
+  <li>A top-up you paid another way is no longer shown as declined: once fal.ai, OpenRouter or another balance covers it, it counts as paid.</li>
+  <li>Failed auto top-ups of one service are one row, "Auto top-up declined", not one bill per try.</li>
+  <li>Unpaid bills can be dismissed, for a subscription you canceled.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.5/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="UQkvtYXGyG9DXhN6VBpbxLniqhXxs/19IiyNWF9rRcxlQA0m+MdXcMYJbNcL6c1apTuS0KT6BbXfMDyghOdzBA==" length="4384675" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.4</title>
       <pubDate>Wed, 16 Dec 2026 22:26:34 +0000</pubDate>
       <sparkle:version>12</sparkle:version>
