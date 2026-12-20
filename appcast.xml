@@ -6,6 +6,19 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.6</title>
+      <pubDate>Sun, 20 Dec 2026 22:50:41 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.6</h3>
+<ul>
+  <li>AI Usage has a Prepaid section: Bunny Stream, Twilio, the Anthropic API and the OpenAI API with their balance, the card that refills them, the last top-up and a top-up the card refused.</li>
+  <li>A balance that stays low is called Low, and Out of money at zero. The checker also writes to you once.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.6/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="J92IC+wiEs1a5Hb8oQ6JnOb6sJQOBfdjN6xIf5U4tF0z1UCaPIDtVMlwuRlT6d0sWedeFBASK57zxfrIpQxmAw==" length="4383407" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.5</title>
       <pubDate>Sat, 19 Dec 2026 04:53:43 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
