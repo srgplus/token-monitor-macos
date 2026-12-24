@@ -6,6 +6,19 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.7</title>
+      <pubDate>Thu, 24 Dec 2026 03:19:04 +0000</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.7</h3>
+<ul>
+  <li>A new page, Studio NAS: free space, the 12 drives, hard shutdowns, failed sign-ins and what happened lately. Overview has one line about it.</li>
+  <li>Your phone gets a message when the NAS shuts down hard, a drive or the storage pool is not healthy, or the NAS is away for 5 minutes.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.7/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="xHfKxEuiFKLOtxAY9C/Qos8WlTLExLNmh6nH43T1/yAyzhV9agEGgr5oT7fJ/R69C9RyDNIXmHSXa+EZw9SvDA==" length="4596071" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.6</title>
       <pubDate>Sun, 20 Dec 2026 22:50:41 +0000</pubDate>
       <sparkle:version>14</sparkle:version>
