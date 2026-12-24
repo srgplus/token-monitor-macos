@@ -6,6 +6,19 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.9</title>
+      <pubDate>Thu, 24 Dec 2026 10:24:52 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.9</h3>
+<ul>
+  <li>Add a Mac with your phone: open Devices on the new Mac, press Add This Mac, scan the code and approve. Nobody signs in on that Mac.</li>
+  <li>Show Devices on This Mac: a Mac can show the state of your devices without a sign-in, to look at only. You switch it on when you add the Mac, or later with a right click on it in Devices.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.9/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="pHbxoJYQe64c0tqmxirsLH7Pe4OOFUiOhcCDpJOmx3ubQfnt9LvTldMZY/aWizXGGS5MGuprcMuAkmHJkHovCA==" length="7372841" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.8</title>
       <pubDate>Thu, 24 Dec 2026 06:45:51 +0000</pubDate>
       <sparkle:version>16</sparkle:version>
