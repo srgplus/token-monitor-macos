@@ -6,6 +6,19 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.10</title>
+      <pubDate>Thu, 24 Dec 2026 20:13:03 +0000</pubDate>
+      <sparkle:version>18</sparkle:version>
+      <sparkle:shortVersionString>2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.10</h3>
+<ul>
+  <li>SRG+ Monitor now quits and updates normally while the Add This Mac window is open.</li>
+  <li>A Mac in Devices asks once for permission to restart, on its own screen. Press Allow there, and Restart in Devices works for that Mac.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.10/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="4eURSSbD6/VQQDkkmkwP1GVlFNMAp+HO22lKajZabiYfIM6vxRAc6YUO5c7qRlWBA6waPWiaNq6SSuZ5IYFFBA==" length="7371923" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.9</title>
       <pubDate>Thu, 24 Dec 2026 10:24:52 +0000</pubDate>
       <sparkle:version>17</sparkle:version>
