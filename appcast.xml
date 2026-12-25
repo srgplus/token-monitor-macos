@@ -6,6 +6,21 @@
     <description>Updates for Token Monitor by SRG+.</description>
     <language>en</language>
     <item>
+      <title>SRG+ Monitor 2.11</title>
+      <pubDate>Fri, 25 Dec 2026 02:31:22 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>2.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>SRG+ Monitor 2.11</h3>
+<ul>
+  <li>Switch the account in the Claude app, and SRG+ Monitor updates that account by itself within 20 seconds.</li>
+  <li>When a Claude sign-in ends, you get a notification, and the account's card has a Sign In button with the email already filled in.</li>
+  <li>SRG+ Monitor reminds you 3 days before a Claude sign-in ends. Claude ends each one after about 30 days.</li>
+  <li>An account that cannot be read shows a dash and the date of its last numbers, not 0%.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/srgplus/token-monitor-macos/releases/download/v2.11/TokenMonitor.dmg" type="application/octet-stream" sparkle:edSignature="i8pF85LRAVKcVmiRjH3/RhmUcNf6dH/Qs+7FON5f6Pga4Xr1wo6hpmeiee2/hpWpmF8QfaqfyUgJiPCSmoXlBQ==" length="7439887" />
+    </item>
+    <item>
       <title>SRG+ Monitor 2.10</title>
       <pubDate>Thu, 24 Dec 2026 20:13:03 +0000</pubDate>
       <sparkle:version>18</sparkle:version>
